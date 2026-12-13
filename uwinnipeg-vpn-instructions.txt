@@ -35,6 +35,11 @@ Added the following hosts to the end of /etc/hosts
 
 You should be able to ssh to all of these machines, if the VPN is working.
 
+4.  Mirror remote filesystem via sshfs
+
+cd
+sshfs moment:. moment
+
 
 ------------------------------------------------------------------------
 OLD INSTRUCTIONS
