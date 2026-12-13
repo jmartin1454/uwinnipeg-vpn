@@ -37,9 +37,13 @@ You should be able to ssh to all of these machines, if the VPN is working.
 
 4.  Mirror remote filesystem via sshfs
 
-cd
-sshfs moment:. moment
+Edit /etc/fuse.conf
+Uncomment user_allow_other
 
+cd
+sshfs -o allow_other moment:. moment
+
+Access \\wsl.localhost in file explorer on windows.
 
 ------------------------------------------------------------------------
 OLD INSTRUCTIONS
